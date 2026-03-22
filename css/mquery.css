@@ -1,0 +1,86 @@
+/* Media Query */
+.container {
+  margin: 0 auto;
+  padding-inline: 12px;
+  width: 100%;
+}
+
+@media screen and (min-width: 768px) {
+  .container {
+    max-width: 720px;
+  }
+}
+@media screen and (max-width: 768px) {
+  #footer .container .footer-content .footer-td {
+    width: 100%;
+  }
+}
+
+@media screen and (min-width: 992px) {
+  .container {
+    max-width: 960px;
+  }
+}
+
+@media screen and (min-width: 1200px) {
+  .container {
+    max-width: 1140px;
+  }
+}
+
+@media screen and (min-width: 1400px) {
+  .container {
+    max-width: 1320px;
+  }
+}
+@media screen and (max-width: 1024px) {
+  #hero .container .hero-content .box-content {
+    width: 100%;
+    padding-block: 80px;
+    display: flex;
+    flex-wrap: wrap;
+  }
+  #hero .container .hero-content .img-box {
+    width: 100%;
+  }
+  #latest {
+    padding-bottom: 0;
+  }
+  #latest .container .latest-cards {
+    width: 100%;
+  }
+  #latest .container .float-cards {
+    width: 100%;
+    gap: 30px;
+  }
+  #authors .container .authors-cards .authors-card {
+    width: 100%;
+  }
+  .rev-child {
+    width: 100%;
+  }
+  #rev .container .rev-content .rev-s-child {
+    width: 100%;
+  }
+  #footer .container .footer-content .footer-fd {
+    width: 100%;
+  }
+
+  .footer-foot {
+    flex-direction: column;
+    gap: 15px;
+  }
+}
+@media screen and (min-width: 768px) and (max-width: 1024px) {
+  #footer .container .footer-content .footer-td {
+    width: 75%;
+  }
+}
+
+@media screen and (min-width: 1024px) and (max-width: 1280px) {
+  #authors .container .authors-cards .authors-card {
+    width: 48%;
+  }
+}
+
+/* Media Query */
